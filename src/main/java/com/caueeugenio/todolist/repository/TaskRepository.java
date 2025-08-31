@@ -1,0 +1,6 @@
+package com.caueeugenio.todolist.repository;
+
+import org.springframework.data.jpa.repository.JpaRepository;
+import com.caueeugenio.todolist.model.Task;
+
+public interface TaskRepository extends JpaRepository<Task, Long> {}
